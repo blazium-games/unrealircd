@@ -49,7 +49,7 @@ RUN echo '#!/bin/bash' > /usr/local/bin/prepare-tests.sh && \
     echo '' >> /usr/local/bin/prepare-tests.sh && \
     echo 'cd /tmp' >> /usr/local/bin/prepare-tests.sh && \
     echo 'rm -rf unrealircd-tests' >> /usr/local/bin/prepare-tests.sh && \
-    echo 'git clone -q --branch master https://github.com/blazium-engine/unrealircd-tests.git unrealircd-tests' >> /usr/local/bin/prepare-tests.sh && \
+    echo 'git clone -q --branch master https://github.com/blazium-games/unrealircd-tests.git unrealircd-tests' >> /usr/local/bin/prepare-tests.sh && \
     echo '' >> /usr/local/bin/prepare-tests.sh && \
     echo 'cd unrealircd-tests' >> /usr/local/bin/prepare-tests.sh && \
     echo '' >> /usr/local/bin/prepare-tests.sh && \
